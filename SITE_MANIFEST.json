@@ -1,0 +1,235 @@
+{
+  "type": "static-site-bundle",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 92,
+      "sha256": "29c119ee9cf3a67f4b41b2454d8eae2c4f2f728330f74bd20d7fcb63bbc96c74"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11352,
+      "sha256": "524fcd5e77fc3d5b006d7accf79f93a4cfddeda1b74b03f8f1d6556239bf7e38"
+    },
+    {
+      "path": "START_HERE_AR.md",
+      "bytes": 3602,
+      "sha256": "5542afbe7b7f7e8b6d4d257af1c712702a42214935bca7d038de772095a16e50"
+    },
+    {
+      "path": "app.js",
+      "bytes": 21090,
+      "sha256": "49046f69fc2ad087c48f734780ec5fa8124c24341bc094425798c40a35e01230"
+    },
+    {
+      "path": "assets/files/phase-1/Algorithms_Course_Project_Phase_1_Requirements.pdf",
+      "bytes": 210661,
+      "sha256": "9838c708071d47d0b4c8f491ce7ec4a1d78d7c0bad9a1f279e090b4becbf6510"
+    },
+    {
+      "path": "assets/files/phase-1/Heba_Activity_Selection_Dataset_120.csv",
+      "bytes": 1741,
+      "sha256": "8d3bccfe050800eaedeb20cc5358d4b59687c1872b882aca9f6095e612430dbe"
+    },
+    {
+      "path": "assets/files/phase-1/Heba_Alshawish_Algorithms_Phase_1_Individual_Submission.pdf",
+      "bytes": 100013,
+      "sha256": "e8238b03fc7f11c7ad7bf4cbfa47e34df00edf5931aaacb9497bee6e7e5d166a"
+    },
+    {
+      "path": "assets/files/phase-1/Khaled_Activity_Selection_Dataset_111.csv",
+      "bytes": 1488,
+      "sha256": "25848b86502b11a434eef4c661ff560a3c30e398ecb05f5674b369b753856b63"
+    },
+    {
+      "path": "assets/files/phase-1/Khaled_Alzeer_Algorithms_Phase_1_Individual_Submission.pdf",
+      "bytes": 126057,
+      "sha256": "573e6be5562ffa9bec82364d8f3f560be8e4aefdf1c7f73cfb22a4e7cd4b2b8a"
+    },
+    {
+      "path": "assets/files/phase-1/Mohammad_Jaber_Algorithms_Phase_1_Individual_Submission.pdf",
+      "bytes": 39835,
+      "sha256": "a9ae3b19a8d2fd67e054484b132066687d6ad095e00ccdb15378618e2a0d8ad5"
+    },
+    {
+      "path": "assets/files/phase-1/Phase1_Original_Submissions.zip",
+      "bytes": 584390,
+      "sha256": "990f1638f64d851f48cb5b36fb49c677d4b8a77aed7bf431dc81d60d60cfef48"
+    },
+    {
+      "path": "assets/files/phase-2/ALG_Phase_2_Task_Scheduling_REDESIGNED.pdf",
+      "bytes": 133422,
+      "sha256": "4d70f6a8d10f469bd44286da8826d761bcd5eaff5e984c83dfae1002c17112b7"
+    },
+    {
+      "path": "assets/files/phase-2/Algorithms_Project_Phase_2_Requirements.pdf",
+      "bytes": 477586,
+      "sha256": "b748bff7996ed5b5336638e550bf8c7793b1770c1fe901df40a85b0607c47530"
+    },
+    {
+      "path": "assets/files/phase-2/Phase2_Original_Submission.zip",
+      "bytes": 551215,
+      "sha256": "3d8a1ec81fabe7fa81104b37b793ed944d40fdc11ccdcb8d93b7e959ba5de434"
+    },
+    {
+      "path": "assets/files/phase-3/ALG_Phase_3_Implementation_and_Initial_Testing.pdf",
+      "bytes": 925722,
+      "sha256": "2c5b3268a24f61542ade7ea0616fd41e3151d101528c086a7510d787a9b43956"
+    },
+    {
+      "path": "assets/files/phase-3/Algorithms_Project_Phase_3_Requirements.pdf",
+      "bytes": 453958,
+      "sha256": "ec471ae5101fac8ac33e3ddd13dae9cc86951c2db4246d826532a049c8deaeae"
+    },
+    {
+      "path": "assets/files/phase-4/ALG_Phase4_Windows_Reviewed_Package.zip",
+      "bytes": 2800046,
+      "sha256": "4be4cde9e70e71f0ba392947b194ab7c0e3eed22d5218dd10261d6872a2cea32"
+    },
+    {
+      "path": "assets/files/phase-4/Algorithms_Project_Phase_4_Requirements.pdf",
+      "bytes": 450726,
+      "sha256": "d6bad0ce29014344ca750f1168e468a7bcf76dbfeb153a8d4bb8a7cf6e9d1ba7"
+    },
+    {
+      "path": "assets/files/phase-4/Phase4_Dashboard_Complete_Guide.pdf",
+      "bytes": 991765,
+      "sha256": "3e33ae98c8f06e1688522dbf9475b1821a29a188ef8f373523085cb6335051dd"
+    },
+    {
+      "path": "assets/files/phase-4/Phase4_Experimental_Evaluation_Report.pdf",
+      "bytes": 877664,
+      "sha256": "b647cd0973a8b6e2e03e6e293903af8bb59179f6f40d96bd01753de3638c1fd4"
+    },
+    {
+      "path": "assets/files/phase-4/Phase4_Project_File_Guide.pdf",
+      "bytes": 875709,
+      "sha256": "c941cafc3be18a784874165331361a19cd440691e1dece13c4db8cf9fef04cad"
+    },
+    {
+      "path": "assets/files/phase-5/ALG_Phase5_Group_Submission_With_File_Guide.zip",
+      "bytes": 3160490,
+      "sha256": "eb6a22631a2274fb8d92db566f3e8afb52d14a0326c0c0baa06891c5ab6d2d7e"
+    },
+    {
+      "path": "assets/files/phase-5/Algorithms_Project_Phase_5_Requirements.pdf",
+      "bytes": 456982,
+      "sha256": "130828d79074e5683dbed703e6c30d47793c042fbc8d391360cd08f370dc322a"
+    },
+    {
+      "path": "assets/files/phase-5/Phase5_Complete_Package_File_Guide.pdf",
+      "bytes": 79833,
+      "sha256": "ac03cb4b79a9c2fc420f0feb711e0d18619754a6960e16e74009c3628325a1e3"
+    },
+    {
+      "path": "assets/files/phase-5/Phase5_Group_Final_Presentation.pdf",
+      "bytes": 555954,
+      "sha256": "a87bfe09e7e37a9dd5fbd949ca85d3f3e7044651ebeee6574489f0118cab2ca5"
+    },
+    {
+      "path": "assets/files/phase-5/Phase5_Group_Final_Presentation.pptx",
+      "bytes": 463545,
+      "sha256": "cb387476fabb49ff16f47531f0168b1e15b870cb87260b1ebf129e429f90a914"
+    },
+    {
+      "path": "assets/files/phase-5/Phase5_IEEE_Conference_Paper.docx",
+      "bytes": 433427,
+      "sha256": "6404c418940e190998013691c3b346421b0dca492537bb9427c77efc065858b0"
+    },
+    {
+      "path": "assets/files/phase-5/Phase5_IEEE_Conference_Paper.pdf",
+      "bytes": 388395,
+      "sha256": "0f4dc3d209239b90a7463ce31d0118e75f17068b86663af857e0fce04552084c"
+    },
+    {
+      "path": "assets/files/phase-5/Presentation_Speaker_Notes.md",
+      "bytes": 2377,
+      "sha256": "4624e58c3f7fc1c8c18b424adf11cad6a2b8116922264061d3a7c1c3fe5877fc"
+    },
+    {
+      "path": "assets/images/figures/fig01_convergence.png",
+      "bytes": 89142,
+      "sha256": "4e8636eaeb12da17198dc15d815ec8640b5d26c56e775085d578dc2d779b984b"
+    },
+    {
+      "path": "assets/images/figures/fig02_objective_comparison.png",
+      "bytes": 77463,
+      "sha256": "9a15b016ebfaa20109be5648efc9b5c244e46b3fb9ce1860f06a6250085b2f4a"
+    },
+    {
+      "path": "assets/images/figures/fig03_execution_time.png",
+      "bytes": 152451,
+      "sha256": "7b0fe3e995745792a228c5da319004ae213633af258d45362fa056888670bf06"
+    },
+    {
+      "path": "assets/images/figures/fig04_fitness_boxplot.png",
+      "bytes": 71005,
+      "sha256": "31d9a1a36081ed0be233b079b64785e4d7d6ad9660e27d3178cc5f11a1a86f06"
+    },
+    {
+      "path": "assets/images/figures/fig05_best_schedule.png",
+      "bytes": 57173,
+      "sha256": "9eb7fef018d46a87745466bfec098d4a62a5935160e14b503550d0cdf5e86820"
+    },
+    {
+      "path": "assets/images/figures/fig06_parameter_heatmap.png",
+      "bytes": 65674,
+      "sha256": "7668b636e81c8b26fcd4b281726a6e3a0af6b996619dce12a1bd0c3573428a96"
+    },
+    {
+      "path": "assets/images/figures/fig07_mutation_sensitivity.png",
+      "bytes": 98226,
+      "sha256": "7d2c77c4efdfcdcb992fa04675ba8ff1832f49805ce522ffbe01ad84ac94a5a3"
+    },
+    {
+      "path": "assets/images/figures/fig08_gap_by_size.png",
+      "bytes": 86922,
+      "sha256": "d73c2557003195fcb1a1f735aed865c16f8a24cde07aa69775c6558c98ff1157"
+    },
+    {
+      "path": "assets/images/team/README.md",
+      "bytes": 521,
+      "sha256": "5447335e40afedca8e4bf72a1d6793d618f791051b275fa49c42445f19bdd105"
+    },
+    {
+      "path": "data/results.js",
+      "bytes": 1579,
+      "sha256": "1635b8c3710cf5e9c732a9103a776f63cb00014521923639eb7fe8bfe2857dff"
+    },
+    {
+      "path": "data/results.json",
+      "bytes": 1469,
+      "sha256": "33bf74a7d1dcfcf6b1e4aaec24ec7828adb73b1f086e98647fbd7f5abd29f327"
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 269,
+      "sha256": "bf69705b6b835411e85f0f6f04a4a4a2f2b7eda4ef737445798f701f5f4e4906"
+    },
+    {
+      "path": "index.html",
+      "bytes": 29138,
+      "sha256": "f92cfa35f62e06a424641337b8299692db4ce23c881ca877bd5a66961565a0f0"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    {
+      "path": "site.webmanifest",
+      "bytes": 273,
+      "sha256": "77216f65e49b8bef03214f53bd3e06a06759c35d6fb7de438da6633c1031be21"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 34990,
+      "sha256": "7e932092107d5689ea6ba3fb0fc0467cb49c81e58c10a2005e1aa7f6b4999513"
+    }
+  ]
+}
