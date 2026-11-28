@@ -2,12 +2,13 @@
 
 A responsive, static HTML/CSS/JavaScript showcase for **Task Scheduling Using a Genetic Algorithm with Greedy Feasibility Repair** — covering all five phases of the Algorithms course project at Al-Zaytoonah University of Jordan.
 
-**Website status:** Local preview tested successfully; GitHub Pages publication is the next step.  
-**GitHub repository:** https://github.com/khaledAlzeer/alg-all-phases-project-showcase  
-**Live portfolio:** Not published yet. The confirmed GitHub Pages link will be added here after deployment.  
+**Live website:** [ALG All Five Phases Showcase](https://khaledalzeer.github.io/alg-all-phases-project-showcase/)  
+**GitHub repository:** [khaledAlzeer/alg-all-phases-project-showcase](https://github.com/khaledAlzeer/alg-all-phases-project-showcase)  
+**Default branch:** `main`  
+**Hosting:** GitHub Pages (static site, published from `main` / `/(root)`)  
 **Repository description:** *An interactive portfolio of all five Algorithms project phases: individual research, GA design, Python implementation, verified experiments, IEEE paper, and live demos.*
 
-> The repository has been created under `khaledAlzeer`. The site's fixed **Source code** / **Website repository** buttons already link to it. The live URL will be added only after the published site is verified.
+Use the live website to navigate all five project phases, view the research documents, explore the figures and open the Phase 3 and Phase 4 Streamlit applications.
 
 ## Quick start in VS Code
 
@@ -72,47 +73,41 @@ If you choose different names or extensions (e.g. `khaled.png`), edit the `photo
 
 **Do not replace the supervisor avatar with a photograph.** The supervisor card intentionally uses an inline SVG silhouette because the user requested no photo. Her official CV button goes directly to the user-provided university document URL: https://app.zuj.edu.jo/instportal/drcv/En/201/3608.pdf . The PDF could not be fetched reliably when the site was prepared, so the site does not guess her surname, qualifications or publication list. The Phase 1 course reports identify the supervisor as **Dr. Katrina**.
 
-## Repository & deployment — GitHub Pages
+## Website and GitHub Pages deployment
 
-**Repository created:** [khaledAlzeer/alg-all-phases-project-showcase](https://github.com/khaledAlzeer/alg-all-phases-project-showcase)  
-**Default branch:** `main`  
-**GitHub Pages:** Not enabled yet. This README will display a live-site link after the site has been successfully published and tested.
+- **Live website:** https://khaledalzeer.github.io/alg-all-phases-project-showcase/
+- **Source repository:** https://github.com/khaledAlzeer/alg-all-phases-project-showcase
+- **Deployment platform:** GitHub Pages
+- **Publishing branch:** `main` (not `master`)
+- **Publishing folder:** `/(root)`
+- **Build system:** None required — static HTML, CSS and JavaScript.
 
-1. Open VS Code / Git Bash **inside the website folder** containing `index.html`. Confirm student photos are ready for public sharing and check the included PDF documents, names and IDs before uploading.
-2. Initialize Git and connect the **existing, empty** repository:
+The repository is the source of the public showcase. The Phase 3 and Phase 4 Streamlit apps remain independently hosted and are linked from the relevant phase sections.
 
-   ```bash
-   git init
-   git branch -M main
-   git remote add origin https://github.com/khaledAlzeer/alg-all-phases-project-showcase.git
-   git status --short
-   git remote -v
-   ```
+### Update the live site
 
-   If this folder is already initialized, do **not** repeat `git init` or add a second `origin`; inspect the existing configuration first.
+Open the website project folder in VS Code, make your changes, and preview them locally:
 
-3. Review staged files (especially personal photos, PDFs and the three original reports), then commit and push:
+```bash
+python -m http.server 5500
+```
 
-   ```bash
-   git add .
-   git status --short
-   git commit -m "Initial five-phase Algorithms project showcase"
-   git push -u origin main
-   ```
+Then open `http://127.0.0.1:5500/index.html` in your browser. When your changes are ready, commit and push them to the already configured `origin` repository:
 
-4. Open [repository Settings → Pages](https://github.com/khaledAlzeer/alg-all-phases-project-showcase/settings/pages). Under **Build and deployment**, select **Deploy from a branch**, `main`, and `/(root)`; click **Save**.
-5. Open the **actual published URL shown by GitHub** in Pages settings. Verify navigation, the five phase pages, all document links and downloads, figure images, Team profiles, the supervisor CV link and both Streamlit live demos.
-6. After publication is confirmed, update the **Live portfolio** entry near the top of this README with that verified link. Then commit the README change:
+```bash
+git status
+git add .
+git commit -m "Update Algorithms project showcase"
+git push origin main
+```
 
-   ```bash
-   git add README.md
-   git commit -m "docs: add verified live GitHub Pages link"
-   git push origin main
-   ```
+GitHub Pages will publish changes from `main` automatically. Check the live website after the deployment completes. If Git reports "nothing to commit", no new commit is required.
 
-7. Optionally add the same live URL in the repository's **About → Website** field.
+To inspect the publishing configuration, open [Settings → Pages](https://github.com/khaledAlzeer/alg-all-phases-project-showcase/settings/pages). To check the deployment, open the repository's **Actions** tab.
 
-GitHub Pages reference: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+**Public content reminder:** Review uploaded PDFs, datasets, student names/IDs, emails and photos with the team before making changes public.
+
+GitHub Pages documentation: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
 ## Live application links
 
