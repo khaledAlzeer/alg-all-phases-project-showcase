@@ -12,7 +12,7 @@ Use the live website to navigate all five project phases, view the research docu
 
 ## Quick start in VS Code
 
-1. Extract the supplied ZIP file into a folder, such as `ALG_All_Phases_Showcase`.
+1. Use the existing `ALG_All_Phases_Showcase` Git repository.
 2. Open **that folder** in VS Code (the folder containing `index.html`).
 3. In VS Code, open `index.html` using a Live Server extension, **or** use the built-in Python server:
 
@@ -32,9 +32,9 @@ Use the live website to navigate all five project phases, view the research docu
 | Overview | Project story, 5-step roadmap, verified summary statistics, links to live apps | Same project across phases |
 | Phase 01 | Three *individual* student reports, 15 different conference papers, distinct datasets and Greedy model | Original uploaded `Phase1.zip` |
 | Phase 02 | Group GA design, binary encoding, genetic operators, mathematical problem, pseudocode/flowchart report | Original uploaded `Phase2.zip` |
-| Phase 03 | Python code structure, tests and implementation report, original GitHub repository and Streamlit app | Original Phase 3 project |
-| Phase 04 | Real 900-run final evaluation, 540 tuning runs, 8 actual saved figures, paper/report and live Streamlit dashboard | Windows-evaluated Phase 4 data |
-| Phase 05 | IEEE-style five-page course paper, editable DOCX, final slides PDF/PPTX, speaker notes and full ZIP | Group Phase 5 submission |
+| Phase 03 | Expanded Python implementation, datasets up to 1000 tasks, 26 initial experiments, 21 unit tests, revised report and live Streamlit app | Expanded Phase 3 project |
+| Phase 04 | Real 2,340-record final evaluation across 26 cases, 540 tuning runs, 8 actual saved figures, paper/report and live Streamlit dashboard | Windows-evaluated Phase 4 data |
+| Phase 05 | Revised IEEE-style course paper, editable DOCX, 13-slide presentation, speaker notes, detailed instructor file guide and complete submission ZIP | Group Phase 5 submission |
 | Our Team | Supervisor (generic silhouette and original university CV URL) plus students in order Khaled, Mohammad, Heba | User-provided names, IDs and social links |
 
 ### Essential Phase 1 clarification
@@ -129,10 +129,13 @@ ALG_All_Phases_Showcase/
 ├── START_HERE_AR.md            Arabic quick-start for local testing and deployment
 ├── favicon.svg                Custom ALG logo
 ├── .nojekyll                  GitHub Pages static publishing support
+├── SITE_MANIFEST.json        File inventory and SHA-256 checksums
+├── .gitattributes            Git file handling configuration
 ├── .gitignore                 Excludes local and temporary files
 ├── site.webmanifest           Browser app manifest
 ├── robots.txt                 Crawler accessibility
 ├── data/
+│   ├── phase4_summary.csv    Verified 78-row experimental summary
 │   ├── results.js            Frontend chart data generated from the measured summary CSV
 │   └── results.json          Same verified values as machine-readable reference
 └── assets/
@@ -141,15 +144,76 @@ ALG_All_Phases_Showcase/
     │   ├── phase-2/          Group GA design, Phase2.zip and requirements
     │   ├── phase-3/          Implementation report and requirements (source is on GitHub)
     │   ├── phase-4/          Evaluated report, guides, project archive and requirements
-    │   └── phase-5/          IEEE paper, slides, notes, guide, full group ZIP and requirements
+    │   └── phase-5/          Revised paper, slides, notes, detailed instructor guides, full ZIP and requirements
     └── images/
         ├── figures/          Eight genuine Phase 4 generated charts
         └── team/             Student profile images
 ```
 
+## Expanded project revision — November 2026
+
+The original 111-task PTSP interval extract remains unchanged.
+The project has been extended using deterministic synthetic datasets.
+
+### Phase 3 — Implementation and initial testing
+
+- Benchmark sizes: 25, 60, 111, 200, 400, 800 and 1000.
+- 26 initial single-seed experiments.
+- 21 passed unit tests: 12 original and 9 additional scaling tests.
+- Updated implementation report and dataset validation.
+- Original GA and Greedy repair methodology preserved.
+- Existing GitHub repository and Streamlit URL preserved.
+
+### Phase 4 — Experimental evaluation
+
+- 26 benchmark cases across seven dataset sizes.
+- 2,340 measured final evaluation records.
+- 780 records per algorithm.
+- 30 independent seeds for stochastic methods.
+- 540 separate parameter-tuning runs.
+- 100% measured schedule feasibility.
+- 20 passed unit tests.
+- 19 passed independent audit checks.
+- Eight generated experimental figures.
+- 78 case-by-method summary rows.
+
+Exact Greedy provides the optimal reference for the
+unweighted single-resource interval scheduling model.
+Its repeated executions are timing measurements.
+Random-Repaired Search is paired with GA by candidate
+evaluation count, not equal elapsed time.
+
+### Phase 5 — Final research submission
+
+- Revised IEEE-style course research manuscript.
+- Updated related work and mathematical formulation.
+- Expanded experimental setup, results and discussion.
+- Updated tables and figures using measured Phase 4 results.
+- Final presentation with 13 slides.
+- Editable DOCX and PPTX files.
+- PDF manuscript and presentation.
+- Speaker notes and detailed instructor file guides.
+- Complete reproducibility and submission archive.
+
+### Dataset provenance
+
+The original 111-task source is preserved.
+The 200, 400, 800 and 1000-task extensions are synthetic,
+not independently collected real-world benchmarks.
+Best, average and worst describe overlap profiles,
+not theoretical algorithmic time complexity.
+
+### Website architecture
+
+The website remains a static HTML/CSS/JavaScript showcase.
+No virtual environment, backend, Node.js installation
+or Python dependencies are required.
+The existing design, repository and deployment URL
+remain unchanged.
+
 ## Accuracy and academic integrity
 
-* Phase 4 numerical values come from the measured Windows experiment files. 900 final records = 300 GA + 300 random baseline + 300 exact Greedy timing repeats. The 540 tuning records were produced separately. Each stochastic method/configuration used 30 independent runs where applicable.
+* Phase 4 numerical values come from the measured Windows experiment files. 2,340 final records = 780 GA + 780 random baseline + 780 exact Greedy timing repeats. Sizes: 25, 60, 111, 200, 400, 800 and 1000. The original 111-task extract is unchanged; larger instances are synthetic extensions. The 540 tuning records were produced separately. Each stochastic method/configuration used 30 independent runs where applicable.
 * For the unweighted, single-resource Activity Selection Problem, **earliest-finish-time Greedy finds the exact maximum task count**. The GA is compared against a proven optimal reference; it is **not claimed to exceed it**.
 * The Phase 5 manuscript is an **IEEE-style course paper**, not an accepted, published or formally submitted IEEE conference paper. Before academic submission, review author approval and student contribution statements.
 * The user's original Phase 1/2 archives are preserved rather than rewritten; PDF previews link to the original submissions.
