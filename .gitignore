@@ -9,3 +9,12 @@ node_modules/
 *.log
 *.tmp
 .cache/
+
+# Additional local and temporary files
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+ALG_Website_Backup_*/
+ALG_All_Phases_Showcase_Backup*/

@@ -1,80 +1,57 @@
-# ابدأ من هون — ALG Project Website
+# ALG Project — الموقع النهائي للمراحل الخمس
 
-الموقع جاهز كواجهة HTML / CSS / JavaScript مستقلة وبداخله ملفات المراحل الخمس وروابط Streamlit.
+الموقع موجود بالفعل على GitHub Pages.
+لا تنشئ Repository جديداً.
 
-## 1) تجربة الموقع على VS Code
+## التحديثات النهائية
 
-- فك ضغط `ALG_All_Phases_Showcase_Ready_For_GitHub_Pages.zip`.
-- افتح فولدر `ALG_All_Phases_Showcase` في VS Code (بداخله `index.html`).
-- من Terminal داخل نفس الفولدر نفّذ:
+- Phase 1 وPhase 2: الحفاظ على الملفات الأصلية.
+- Phase 3: توسعة البيانات حتى 1000 مهمة.
+- Phase 3: 26 تجربة أولية و21 اختباراً ناجحاً.
+- Phase 4: 26 حالة تجريبية و2340 نتيجة فعلية.
+- Phase 4: 540 تجربة لضبط المعاملات.
+- Phase 4: 20 اختباراً و19 فحص تدقيق ناجحاً.
+- Phase 4: ثمانية رسوم بيانية.
+- Phase 5: البحث والعرض النهائي والتوثيق المعدل.
 
-```bash
-python -m http.server 5500
-```
+## تشغيل الموقع محلياً
 
-- افتح `http://localhost:5500/` في المتصفح.
-- جرّب من القائمة الجانبية: Overview، ثم Phase 01 إلى Phase 05، ثم Our Team.
-- للإيقاف اضغط `Ctrl + C`.
+افتح مجلد المشروع الحالي باستخدام VS Code.
 
-## 2) صور الفريق (اختيارية)
+نفذ:
 
-احفظ الصور التي يوافق أصحابها على نشرها هنا:
+    python -m http.server 5500
 
-```text
-assets/images/team/khaled.jpg
-assets/images/team/mohammad.jpg
-assets/images/team/heba.jpg
-```
+ثم افتح:
 
-الموقع سيعرضها تلقائيًا بعد تحديث الصفحة. إذا لم تضفها، تظهر صورة حساب رمزية افتراضية.
+http://localhost:5500/
 
-**الدكتورة المشرفة:** لا تضف صورتها إطلاقًا؛ حسب طلبك استخدمنا صورة حساب رمزية مع زر رابط السيرة الذاتية الرسمي.
+لا يحتاج الموقع إلى .venv أو تثبيت مكتبات Python
+أو Node.js أو أي نظام Backend.
 
-## 3) ريبو GitHub الذي تقترح تنشئه
+## النشر
 
-- **Repository name:** `alg-all-phases-project-showcase`
-- **Description:** `An interactive portfolio of all five Algorithms project phases: individual research, GA design, Python implementation, verified experiments, IEEE paper, and live demos.`
-- **Visibility:** Public، بعد مراجعة الملفات والصور التي ستنشر.
-- **Default branch:** `main`
-- لا تنشئ README أو gitignore من GitHub، لأنهما موجودان داخل الفولدر بالفعل.
+بعد مراجعة الموقع والتأكد من سلامة الملفات:
 
-من Git Bash داخل فولدر الموقع:
+    git status
+    git add .
+    git commit -m "Finalize expanded algorithms project showcase"
+    git push origin main
 
-```bash
-git init
-git branch -M main
-git remote add origin https://github.com/khaledAlzeer/alg-all-phases-project-showcase.git
-git add .
-git status --short
-git commit -m "Initial complete five-phase algorithms research website"
-git push -u origin main
-```
+## الروابط الرسمية
 
-## 4) تشغيل الموقع على GitHub Pages
+Website:
+https://khaledalzeer.github.io/alg-all-phases-project-showcase/
 
-بعد نجاح الـPush:
+Phase 3:
+https://alg-task-scheduling-ga.streamlit.app/
 
-1. افتح GitHub Repository الجديد.
-2. Settings → Pages.
-3. Source: `Deploy from a branch`.
-4. Branch: `main`، Folder: `/(root)` ثم Save.
-5. افتح الرابط الذي يعطيك GitHub Pages بعد نجاح النشر.
+Phase 4:
+https://alg-phase4-evaluation.streamlit.app/
 
-العنوان المتوقع (وليس عنوانًا مؤكدًا قبل النشر):
+تبقى روابط التطبيقات والموقع والـ repositories الحالية دون تغيير.
 
-`https://khaledalzeer.github.io/alg-all-phases-project-showcase/`
+## ملاحظات
 
-بعد التأكد من الرابط، عدّل `README.md` وأضف رابط الـLive Demo الحقيقي في بدايته، ثم Commit وPush جديدين.
-
-## 5) ملاحظة مهمة عن Phase 1
-
-Phase 1 كان **تسليمًا فرديًا لكل عضو**: خالد 111 مهمة وداتا CSV، محمد 119 مهمة موثقة في تقريره لكن ملف CSV المستقل غير موجود ضمن الملف الذي رفعته، وهبة 120 مهمة وداتا CSV. الموقع حافظ على هذا الاختلاف ولم يخلط الداتا ببعض.
-
-Phase 2–5 تمثل المشروع الجماعي وتطوره.
-
-## 6) رابط تطبيقات Streamlit
-
-- Phase 3: https://alg-task-scheduling-ga.streamlit.app/
-- Phase 4: https://alg-phase4-evaluation.streamlit.app/
-
-> راجع `README.md` الإنجليزي لمعلومات ملفات المشروع وشرح التقنيات والملاحظات العلمية والتحقق من الـResults.
+البيانات الموسعة هي بيانات اصطناعية مشتقة من المصدر الأصلي.
+توجد التقارير والنتائج والملفات اللازمة داخل مجلدات المشروع.

@@ -72,28 +72,30 @@ const resourceGroups = {
     asResource('Phase 2 instructor requirements','Official specification for evolutionary algorithm formulation and design.','phase-2/Algorithms_Project_Phase_2_Requirements.pdf','PDF')
   ],
   'p3-resources':[
-    asResource('Phase 3 — Implementation report','PDF explaining Python architecture, datasets, initial tests and results.','phase-3/ALG_Phase_3_Implementation_and_Initial_Testing.pdf','PDF',{label:'PRIMARY DELIVERABLE'}),
+    asResource('Phase 3 — Implementation report','Revised report covering 26 initial runs, 21 passing tests and scaling to 1,000 tasks.','phase-3/ALG_Phase_3_Implementation_and_Initial_Testing.pdf','PDF',{label:'PRIMARY DELIVERABLE'}),
     asResource('Phase 3 complete source on GitHub','Actual Python implementation: alg.py, data_io.py, app.py and tests.',PHASE3_REPO,'GIT',{label:'SOURCE CODE'}),
     asResource('Try the live Task Scheduling app','Run the GA + Greedy Repair program in the Streamlit interface.',PHASE3_LIVE,'LIVE',{label:'DEPLOYED DEMO'}),
+    asResource('Expanded Phase 3 datasets and measured results','Original and synthetic datasets, 26 initial records and provenance manifest.','https://github.com/khaledAlzeer/task-scheduling-ga-greedy/tree/5c1b2d8/data','GIT'),
     asResource('Phase 3 instructor requirements','Official implementation, testing and submission checklist.','phase-3/Algorithms_Project_Phase_3_Requirements.pdf','PDF')
   ],
   'p4-resources':[
-    asResource('Phase 4 — Experimental evaluation report','Full research evaluation, baseline comparison, statistical findings and figures.','phase-4/Phase4_Experimental_Evaluation_Report.pdf','PDF',{label:'PRIMARY DELIVERABLE'}),
+    asResource('Phase 4 — Experimental evaluation report','Expanded 26-case evaluation, 2,340 final records, statistical analysis and eight regenerated figures.','phase-4/Phase4_Experimental_Evaluation_Report.pdf','PDF',{label:'PRIMARY DELIVERABLE'}),
     asResource('Phase 4 reproducibility repository','Executable scripts, saved CSV measurements, independent audit and plots.',PHASE4_REPO,'GIT',{label:'SOURCE + RAW DATA'}),
     asResource('Live experimental results dashboard','Explore 30-run metrics, individual experiments, figures and parameter sensitivity.',PHASE4_LIVE,'LIVE',{label:'DEPLOYED DASHBOARD'}),
-    asResource('Complete Windows-evaluated project archive','Full reviewed Phase 4 package with source, 900 final runs and 540 tuning records.','phase-4/ALG_Phase4_Windows_Reviewed_Package.zip','ZIP'),
+    asResource('Complete Windows-evaluated project archive','Full reviewed Phase 4 package with source, 2,340 final records and 540 tuning records.','phase-4/ALG_Phase4_Windows_Reviewed_Package.zip','ZIP'),
     asResource('Project file guide','Documentation of folders, datasets, source files, measurements and figures.','phase-4/Phase4_Project_File_Guide.pdf','PDF'),
     asResource('Dashboard complete functional guide','Detailed explanation of the dashboard, tabs, graph axes and statistics.','phase-4/Phase4_Dashboard_Complete_Guide.pdf','PDF'),
     asResource('Phase 4 instructor requirements','Experimental methodology, baselines, statistics and reproducibility rubric.','phase-4/Algorithms_Project_Phase_4_Requirements.pdf','PDF')
   ],
   'p5-resources':[
     asResource('Complete Phase 5 group submission ZIP','IEEE manuscript, group slides, source and data package, references and documentation.','phase-5/ALG_Phase5_Group_Submission_With_File_Guide.zip','ZIP',{label:'FULL PACKAGE'}),
-    asResource('IEEE conference-style research paper','Five-page group manuscript integrating the five phases and actual experiments.','phase-5/Phase5_IEEE_Conference_Paper.pdf','PDF',{label:'PRIMARY MANUSCRIPT'}),
+    asResource('IEEE conference-style research paper','Revised five-page manuscript integrating the mathematical model and expanded 26-case evaluation.','phase-5/Phase5_IEEE_Conference_Paper.pdf','PDF',{label:'PRIMARY MANUSCRIPT'}),
     asResource('Editable paper — Microsoft Word','Editable IEEE-format source corresponding to the research PDF.','phase-5/Phase5_IEEE_Conference_Paper.docx','DOCX'),
-    asResource('Final presentation — PowerPoint','Twelve-slide group presentation with design, code, evaluation and conclusions.','phase-5/Phase5_Group_Final_Presentation.pptx','PPTX',{label:'PRESENTATION SOURCE'}),
+    asResource('Final presentation — PowerPoint','Thirteen-slide group presentation with design, code, evaluation and conclusions.','phase-5/Phase5_Group_Final_Presentation.pptx','PPTX',{label:'PRESENTATION SOURCE'}),
     asResource('Final presentation — PDF','Presentation slides in PDF for easy reading and download.','phase-5/Phase5_Group_Final_Presentation.pdf','PDF'),
     asResource('Speaker notes','Discussion outline for the team presentation, originally included with the package.','phase-5/Presentation_Speaker_Notes.md','MD'),
     asResource('Complete package file guide','File-by-file map of the paper, presentation, documentation and reproducibility folders.','phase-5/Phase5_Complete_Package_File_Guide.pdf','PDF'),
+    asResource('Detailed folder and file guide for instructor','Complete explanation of the expanded submission structure.','phase-5/Phase5_Complete_Folder_And_File_Guide_For_Instructor.pdf','PDF'),
     asResource('Phase 5 instructor requirements','IEEE format, sections, 5–7 page limit, presentation and deliverables.','phase-5/Algorithms_Project_Phase_5_Requirements.pdf','PDF')
   ]
 };
@@ -168,7 +170,7 @@ function setupComparison(){
     const d=measuredResults.find(x=>x.instance===select.value);if(!d)return;
     const bars=[{label:'Exact Greedy',value:d.optimum,css:'bar-opt'},{label:'Genetic Algorithm',value:d.ga,css:'bar-ga'},{label:'Random-Repaired',value:d.random,css:'bar-random'}];
     document.getElementById('comparison-bars').innerHTML=bars.map(b=>`<div class="bar-line ${b.css}"><span class="bar-label">${b.label}</span><div class="bar-track"><span class="bar-fill" style="width:${(b.value/d.optimum*100).toFixed(3)}%"></span></div><strong>${b.value.toFixed(2)}</strong></div>`).join('');
-    document.getElementById('comparison-notes').textContent=`${d.instance} · ${d.n} tasks · GA mean gap ${d.gap.toFixed(2)}% across 30 independent seeds. Higher fitness is better; Exact Greedy is optimal for this unweighted interval model. Source: Phase 4 saved run-level CSV.`;
+    document.getElementById('comparison-notes').textContent=`${d.instance} · ${d.n} tasks · GA mean gap ${d.gap.toFixed(2)}% across 30 independent GA seeds. Higher fitness is better; Exact Greedy is optimal for this unweighted interval model. Source: Phase 4 saved run-level CSV.`;
   }
   select.addEventListener('change',update);update();
 }
