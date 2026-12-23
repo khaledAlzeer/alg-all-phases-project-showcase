@@ -6,7 +6,7 @@ A responsive, static HTML/CSS/JavaScript showcase for **Task Scheduling Using a 
 **GitHub repository:** [khaledAlzeer/alg-all-phases-project-showcase](https://github.com/khaledAlzeer/alg-all-phases-project-showcase)  
 **Default branch:** `main`  
 **Hosting:** GitHub Pages (static site, published from `main` / `/(root)`)  
-**Repository description:** *An interactive portfolio of all five Algorithms project phases: individual research, GA design, Python implementation, verified experiments, IEEE paper, and live demos.*
+**Repository description:** *An interactive portfolio of all five Algorithms project phases: individual research, GA design, Python implementation, verified experiments, private IEEE-style manuscript and public presentation materials, and live demos.*
 
 Use the live website to navigate all five project phases, view the research documents, explore the figures and open the Phase 3 and Phase 4 Streamlit applications.
 
@@ -34,7 +34,7 @@ Use the live website to navigate all five project phases, view the research docu
 | Phase 02 | Group GA design, binary encoding, genetic operators, mathematical problem, pseudocode/flowchart report | Original uploaded `Phase2.zip` |
 | Phase 03 | Expanded Python implementation, datasets up to 1000 tasks, 26 initial experiments, 21 unit tests, revised report and live Streamlit app | Expanded Phase 3 project |
 | Phase 04 | Real 2,340-record final evaluation across 26 cases, 540 tuning runs, 8 actual saved figures, paper/report and live Streamlit dashboard | Windows-evaluated Phase 4 data |
-| Phase 05 | Revised IEEE-style course paper, editable DOCX, 13-slide presentation, speaker notes, detailed instructor file guide and complete submission ZIP | Group Phase 5 submission |
+| Phase 05 | Private revised IEEE-style course paper (6 pages); public 13-slide presentation, speaker notes, instructor requirements and presentation-only ZIP | Group Phase 5 submission |
 | Our Team | Supervisor (generic silhouette and original university CV URL) plus students in order Khaled, Mohammad, Heba | User-provided names, IDs and social links |
 
 ### Essential Phase 1 clarification
@@ -144,7 +144,7 @@ ALG_All_Phases_Showcase/
     │   ├── phase-2/          Group GA design, Phase2.zip and requirements
     │   ├── phase-3/          Implementation report and requirements (source is on GitHub)
     │   ├── phase-4/          Evaluated report, guides, project archive and requirements
-    │   └── phase-5/          Revised paper, slides, notes, detailed instructor guides, full ZIP and requirements
+    │   └── phase-5/          Public slides, notes, instructor guides, presentation-only ZIP and requirements; paper kept privately
     └── images/
         ├── figures/          Eight genuine Phase 4 generated charts
         └── team/             Student profile images
@@ -185,15 +185,15 @@ evaluation count, not equal elapsed time.
 
 ### Phase 5 — Final research submission
 
-- Revised IEEE-style course research manuscript.
+- Revised six-page IEEE-style course manuscript, held privately.
 - Updated related work and mathematical formulation.
 - Expanded experimental setup, results and discussion.
 - Updated tables and figures using measured Phase 4 results.
 - Final presentation with 13 slides.
-- Editable DOCX and PPTX files.
-- PDF manuscript and presentation.
+- Editable manuscript DOCX is private; presentation PPTX is public.
+- The revised six-page PDF manuscript is private; the presentation PDF is public.
 - Speaker notes and detailed instructor file guides.
-- Complete reproducibility and submission archive.
+- Complete submission archive is private; the public ZIP contains only presentation materials and requirements.
 
 ### Dataset provenance
 
@@ -210,6 +210,10 @@ No virtual environment, backend, Node.js installation
 or Python dependencies are required.
 The existing design, repository and deployment URL
 remain unchanged.
+
+## Manuscript access and public archive
+
+The revised six-page IEEE-style manuscript (PDF and DOCX) and the complete Phase 5 submission archive are **not hosted on this public GitHub Pages site**. Access is provided privately by the authors. The public Phase 5 ZIP contains only the presentation PDF/PPTX, speaker notes and instructor requirements. Earlier public versions may still exist in Git history, forks, caches or previously downloaded copies; deleting the files from the current branch does not erase those copies. Never upload the private paper or full submission to this public repository.
 
 ## Accuracy and academic integrity
 

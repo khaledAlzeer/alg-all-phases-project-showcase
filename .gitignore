@@ -18,3 +18,10 @@ node_modules/
 .ruff_cache/
 ALG_Website_Backup_*/
 ALG_All_Phases_Showcase_Backup*/
+
+# Private Phase 5 manuscript and full submission: never publish
+/assets/files/phase-5/*IEEE*Paper*
+/assets/files/phase-5/ALG_Phase5_Group_Submission*.zip
+*Private_Submission*.zip
+*PRIVATE_DO_NOT_PUBLISH*
+IEEE_Paper_Revised_Private.*

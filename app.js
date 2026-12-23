@@ -88,14 +88,12 @@ const resourceGroups = {
     asResource('Phase 4 instructor requirements','Experimental methodology, baselines, statistics and reproducibility rubric.','phase-4/Algorithms_Project_Phase_4_Requirements.pdf','PDF')
   ],
   'p5-resources':[
-    asResource('Complete Phase 5 group submission ZIP','IEEE manuscript, group slides, source and data package, references and documentation.','phase-5/ALG_Phase5_Group_Submission_With_File_Guide.zip','ZIP',{label:'FULL PACKAGE'}),
-    asResource('IEEE conference-style research paper','Revised five-page manuscript integrating the mathematical model and expanded 26-case evaluation.','phase-5/Phase5_IEEE_Conference_Paper.pdf','PDF',{label:'PRIMARY MANUSCRIPT'}),
-    asResource('Editable paper — Microsoft Word','Editable IEEE-format source corresponding to the research PDF.','phase-5/Phase5_IEEE_Conference_Paper.docx','DOCX'),
+    asResource('Phase 5 public presentation ZIP','Slides (PDF/PPTX), speaker notes and instructor requirements. The manuscript and full submission archive are private.','phase-5/ALG_Phase5_Public_Presentation_Materials.zip','ZIP',{label:'PUBLIC MATERIALS'}),
     asResource('Final presentation — PowerPoint','Thirteen-slide group presentation with design, code, evaluation and conclusions.','phase-5/Phase5_Group_Final_Presentation.pptx','PPTX',{label:'PRESENTATION SOURCE'}),
     asResource('Final presentation — PDF','Presentation slides in PDF for easy reading and download.','phase-5/Phase5_Group_Final_Presentation.pdf','PDF'),
     asResource('Speaker notes','Discussion outline for the team presentation, originally included with the package.','phase-5/Presentation_Speaker_Notes.md','MD'),
-    asResource('Complete package file guide','File-by-file map of the paper, presentation, documentation and reproducibility folders.','phase-5/Phase5_Complete_Package_File_Guide.pdf','PDF'),
-    asResource('Detailed folder and file guide for instructor','Complete explanation of the expanded submission structure.','phase-5/Phase5_Complete_Folder_And_File_Guide_For_Instructor.pdf','PDF'),
+    asResource('Complete package file guide','Historical package map; the manuscript and complete submission are available privately.','phase-5/Phase5_Complete_Package_File_Guide.pdf','PDF'),
+    asResource('Detailed folder and file guide for instructor','Guide to the earlier expanded submission structure; manuscript access is private.','phase-5/Phase5_Complete_Folder_And_File_Guide_For_Instructor.pdf','PDF'),
     asResource('Phase 5 instructor requirements','IEEE format, sections, 5–7 page limit, presentation and deliverables.','phase-5/Algorithms_Project_Phase_5_Requirements.pdf','PDF')
   ]
 };
